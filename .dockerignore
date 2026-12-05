@@ -1,0 +1,12 @@
+.git
+.azure
+node_modules
+dist
+infra
+tests
+.env
+.env.*
+*.tsbuildinfo
+*.log
+azure.yaml
+.github
